@@ -17,10 +17,16 @@ public class LoginPageController {
 		logger.info("get login run");
 		return "login";
 	}
+	
 	@GetMapping("/forgot-password")
 	public String showForgotPage() {
 		logger.info("run forgpt password page");
 		return "forgot-password";
+	}
+	@GetMapping("/showVerifyEmail")
+	public String showVerifyEmailPage() {
+		logger.info("run show verify email page");
+		return "verifyEmail";
 	}
 	
 }

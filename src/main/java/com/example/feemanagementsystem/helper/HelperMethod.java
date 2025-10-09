@@ -3,6 +3,7 @@ package com.example.feemanagementsystem.helper;
 import com.example.feemanagementsystem.entity.Users;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
+import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Component;
 
 import java.util.UUID;
@@ -30,5 +31,12 @@ public class HelperMethod {
                 "\n"+"password "+password;
         String subject="welcome to lincpay !";
         emailSender.sendEmail(to,body,subject);
+    }
+    
+    public void sentOtp(String email,String genOtp) {
+    	String to=email;
+    	String body="Dear, use this otp to forgot your password  "+genOtp;
+    	String subject="Sent Otp";
+    	emailSender.sendEmail(to, body, subject);
     }
 }

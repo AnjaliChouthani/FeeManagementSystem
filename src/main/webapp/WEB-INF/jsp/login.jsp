@@ -152,7 +152,7 @@
                 <input type="password" id="password" name="password" required>
 
                 <button type="submit">Login</button>
-				<a href="/forgot-password" class="forgotPass" target="_blank">Forgot Password ? </a>
+				<a href="/showVerifyEmail" class="forgotPass" target="_blank">Forgot Password ? </a>
             </form>
         </div>
     </div>

@@ -49,13 +49,15 @@ public class SecurityConfig {
                           .requestMatchers(
                         		
                         		 // your login page URL
-//                        		  "/**",
+                        		
                         		  "/mainLogin",
                         		  "/forgot-password",
                         		    "/auth/**", 
                         		    "/WEB-INF/jsp/**",
                         		    "/resources/**",
                         		    "/password-controller/**",
+                        		    "/showVerifyEmail",
+                        		    "/otp-controller/**",
                                   "/v3/api-docs/**",
                                   "/swagger-ui/**",
                                   "/swagger-ui.html",
